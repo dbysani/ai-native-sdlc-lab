@@ -1,0 +1,4 @@
+node_modules/
+outbox/
+prisma/*.db
+prisma/*.db-journal
